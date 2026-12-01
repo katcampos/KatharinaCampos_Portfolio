@@ -1,0 +1,335 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Katharina Campos · Fashion, Styling & Photography · Portfolio</title>
+<meta name="description" content="Katharina Campos — Brazilian stylist, photographer and art director. Fashion and portrait work from Los Angeles, the Bay Area and Brazil.">
+<meta name="robots" content="noindex">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Anybody:wdth,wght@50..150,400..900&family=Hanken+Grotesk:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Geist+Mono:wght@400;500&display=swap">
+<style>
+:root{color-scheme:dark;--ink:#0b0b0c;--panel:#141415;--panel-2:#1b1b1d;--line:#2a2a2d;--paper:#f0ede7;--mute:#9a968f;
+--green:#5fe08f;--pink:#ee12c1;--violet:#6a5cff;--orange:#ff6a3d;
+--display:"Anybody","Arial Black",Impact,sans-serif;--body:"Hanken Grotesk","Helvetica Neue",Arial,sans-serif;--mono:"Geist Mono",ui-monospace,Menlo,monospace;
+--gutter:clamp(16px,4vw,56px);--max:1360px;--gap:clamp(10px,1.4vw,18px)}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--ink);color:var(--paper);font:400 17px/1.6 var(--body);-webkit-font-smoothing:antialiased;overflow-x:hidden}
+img{max-width:100%;display:block}
+a{color:inherit}
+::selection{background:var(--pink);color:#fff}
+:focus-visible{outline:2px solid var(--green);outline-offset:3px;border-radius:6px}
+.grain{position:fixed;inset:-50%;z-index:60;pointer-events:none;opacity:.08;mix-blend-mode:screen;
+  background-image:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='180' height='180'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2' stitchTiles='stitch'/><feColorMatrix values='0 0 0 0 1  0 0 0 0 1  0 0 0 0 1  0 0 0 1.1 0'/></filter><rect width='100%' height='100%' filter='url(%23n)'/></svg>");
+  animation:grain 1.2s steps(6) infinite}
+@keyframes grain{0%{transform:translate(0,0)}20%{transform:translate(-3%,2%)}40%{transform:translate(2%,-3%)}60%{transform:translate(-2%,-1%)}80%{transform:translate(3%,3%)}100%{transform:translate(0,0)}}
+@media (prefers-reduced-motion:reduce){.grain{animation:none}html{scroll-behavior:auto}}
+.wrap{max-width:var(--max);margin-inline:auto;padding-inline:var(--gutter)}
+.mono{font-family:var(--mono);font-size:12px;letter-spacing:.12em;text-transform:uppercase}
+
+/* nav (same pill as the main site) */
+.nav{position:fixed;left:50%;transform:translateX(-50%);top:calc(14px + env(safe-area-inset-top,0px));z-index:50;display:flex;align-items:center;gap:4px;padding:6px 6px 6px 10px;border-radius:999px;
+  background:rgba(20,20,21,.72);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border:1px solid var(--line);max-width:calc(100% - 24px)}
+.nav .logo{padding:0 6px 0 0}.nav .logo:hover{background:none}
+.nav img{width:34px;min-width:34px;height:auto}
+.nav a{text-decoration:none;font:500 13px/1 var(--body);padding:10px 13px;border-radius:999px;color:var(--mute);transition:color .2s,background .2s;white-space:nowrap}
+.nav a:hover{color:var(--paper);background:var(--panel-2)}
+.nav a.cta{background:var(--paper);color:var(--ink)}
+.nav a.cta:hover{background:var(--pink);color:#fff}
+@media (max-width:560px){.hide-s{display:none}}
+
+/* figures */
+.f{margin:0;position:relative;overflow:hidden;background:var(--panel)}
+.f .zoom{all:unset;display:block;cursor:zoom-in;width:100%;height:100%}
+.f img{width:100%;height:100%;object-fit:cover;transition:transform 1.1s cubic-bezier(.2,.8,.2,1)}
+.f:hover img{transform:scale(1.015)}
+.cap{margin-top:10px;font-size:11px;color:var(--mute);letter-spacing:.1em}
+
+/* hero / cover */
+.cover{position:relative;min-height:100svh;display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr)}
+.cover .txt{display:flex;flex-direction:column;justify-content:flex-end;padding:clamp(110px,14vh,160px) var(--gutter) clamp(36px,6vh,64px)}
+.cover .f{height:100svh;border-radius:0}
+.cover .f img{object-position:50% 38%}
+.kick{color:var(--mute);margin:0 0 22px;display:flex;align-items:center;gap:10px}
+.kick .dot{width:8px;height:8px;border-radius:50%;background:var(--pink);box-shadow:0 0 14px var(--pink)}
+.name{margin:0;font:900 clamp(52px,8.4vw,150px)/.84 var(--display);font-stretch:150%;font-variation-settings:"wdth" 150;text-transform:uppercase;letter-spacing:-.02em}
+.name span{display:block;white-space:nowrap}
+.name .l2{color:transparent;-webkit-text-stroke:2px var(--paper)}
+.roles{margin:22px 0 0;color:var(--paper)}
+.roles i{font-style:normal;color:var(--pink);margin-inline:6px}
+.state{margin:26px 0 0;max-width:44ch;font:400 clamp(17px,1.35vw,20px)/1.55 var(--body);color:#cfcac2;text-wrap:pretty}
+.toc{display:flex;flex-wrap:wrap;gap:6px 18px;margin:34px 0 0;padding:16px 0 0;border-top:1px solid var(--line)}
+.toc a{text-decoration:none;color:var(--mute);font-size:11px;transition:color .2s}
+.toc a b{color:var(--pink);font-weight:500;margin-right:6px}
+.toc a:hover{color:var(--paper)}
+.cover .credit{position:absolute;right:16px;bottom:14px;z-index:2;color:#fff;opacity:.75;font-size:10px;text-shadow:0 1px 8px rgba(0,0,0,.6)}
+@media (max-width:900px){.cover{grid-template-columns:1fr}.cover .f{height:78svh;order:-1}.cover .txt{padding-top:36px}}
+
+/* chapters */
+.ch{margin-top:clamp(110px,14vw,200px)}
+.opener{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:clamp(20px,4vw,64px);align-items:end}
+.opener.flip{grid-template-columns:minmax(0,5fr) minmax(0,7fr)}
+.opener.flip .lead{order:2}
+.opener .lead{aspect-ratio:2/3;max-height:92vh;width:100%}
+.opener .side{display:flex;flex-direction:column;gap:22px;padding-bottom:6px}
+.num{font:500 14px/1 var(--mono);color:var(--pink);letter-spacing:.1em}
+.ttl{margin:0;font:900 clamp(44px,6.4vw,104px)/.86 var(--display);font-stretch:150%;font-variation-settings:"wdth" 150;text-transform:uppercase;letter-spacing:-.02em}
+.desc{margin:0;color:#cfcac2;font-size:17px;line-height:1.55;max-width:38ch;text-wrap:pretty}
+.role{color:var(--paper);font-size:11px;letter-spacing:.14em;padding:9px 13px;border:1px solid var(--line);border-radius:999px;align-self:flex-start}
+.side .small{width:min(100%,300px);aspect-ratio:2/3}
+@media (max-width:900px){.opener,.opener.flip{grid-template-columns:1fr}.opener.flip .lead{order:0}.opener .lead{max-height:none}.side .small{display:none}}
+
+.row{display:grid;gap:var(--gap);margin-top:var(--gap)}
+.r3{grid-template-columns:repeat(3,minmax(0,1fr))}
+.r3 .f{aspect-ratio:2/3}
+.r2c{grid-template-columns:repeat(2,minmax(0,1fr));max-width:calc((100% - 2*var(--gap))*2/3 + var(--gap));margin-inline:auto}
+.r2c .f{aspect-ratio:2/3}
+.solo{margin:clamp(60px,8vw,120px) auto 0;width:min(100%,680px)}
+.solo .f{aspect-ratio:4/5}
+.solo.tall .f{aspect-ratio:2/3}
+.pair-note{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
+@media (max-width:700px){.r3{grid-template-columns:1fr 1fr}.r3>:last-child:nth-child(odd){grid-column:1/-1}.r3>:last-child:nth-child(odd).f{aspect-ratio:4/5}.r2c{max-width:none}}
+
+/* full bleed */
+.bleed{margin-top:clamp(110px,14vw,200px)}
+.bleed .f{width:100%;aspect-ratio:16/9;max-height:92vh}
+.bleed .f img{object-fit:contain;background:#000}
+.bleed .f.cov img{object-fit:cover}
+.bleed .wrap{display:flex;justify-content:space-between;gap:16px;margin-top:12px}
+
+/* closing */
+.close{margin-top:clamp(110px,14vw,200px);display:grid;place-items:center}
+.close .f{width:min(100%,760px);aspect-ratio:2/3;max-height:96vh}
+
+/* practice */
+.sec-h{display:flex;align-items:center;gap:16px;margin-bottom:22px}
+.sec-h h2{margin:0;font:800 clamp(20px,2.2vw,28px)/1 var(--display);font-stretch:120%;font-variation-settings:"wdth" 120;text-transform:uppercase;white-space:nowrap}
+.sec-h .bar{flex:1;height:2px;background:var(--line)}
+.sec-h .mono{color:var(--mute)}
+.lede-s{margin:0 0 26px;color:var(--mute);max-width:60ch}
+.cards{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:var(--gap)}
+.card{text-decoration:none;display:flex;flex-direction:column;background:var(--panel);border:1px solid var(--line);border-radius:16px;overflow:hidden;transition:border-color .3s}
+.card .im{aspect-ratio:4/3;overflow:hidden;background:#111}
+.card img{width:100%;height:100%;object-fit:cover;transition:transform .8s cubic-bezier(.2,.8,.2,1)}
+.card:hover{border-color:var(--pink)}
+.card:hover img{transform:scale(1.04)}
+.card .lb{padding:12px 14px;display:flex;justify-content:space-between;align-items:center;gap:10px}
+.card b{font:600 14px/1.25 var(--body)}
+.card .mono{display:block;color:var(--mute);font-size:10px;margin-top:3px}
+.card .ar{color:var(--mute)}
+@media (max-width:900px){.cards{grid-template-columns:1fr 1fr}}
+
+/* about */
+.about{display:grid;grid-template-columns:minmax(0,4fr) minmax(0,7fr);gap:clamp(24px,5vw,80px);align-items:start}
+.about .f{aspect-ratio:4/5;border-radius:0}
+.about .f img{filter:grayscale(1)}
+.about h2{margin:0 0 20px;font:900 clamp(34px,4.4vw,64px)/.9 var(--display);font-stretch:140%;font-variation-settings:"wdth" 140;text-transform:uppercase}
+.about p{margin:0 0 16px;color:#cfcac2;max-width:58ch;text-wrap:pretty}
+.facts{margin:28px 0 0;border-top:1px solid var(--line)}
+.facts div{display:grid;grid-template-columns:150px minmax(0,1fr);gap:16px;padding:12px 0;border-bottom:1px solid var(--line)}
+.facts dt{font-family:var(--mono);font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:var(--mute);padding-top:3px}
+.facts dd{margin:0;font-size:15px}
+@media (max-width:800px){.about{grid-template-columns:1fr}.about .f{max-width:420px}.facts div{grid-template-columns:110px 1fr}}
+
+/* contact */
+.contact{margin-top:clamp(110px,14vw,200px);padding-bottom:clamp(60px,8vw,110px)}
+.contact h2{margin:0;font:900 clamp(40px,7vw,120px)/.86 var(--display);font-stretch:150%;font-variation-settings:"wdth" 150;text-transform:uppercase}
+.contact h2 a{text-decoration:none;color:transparent;-webkit-text-stroke:2px var(--paper);transition:color .3s}
+.contact h2 a:hover{color:var(--pink);-webkit-text-stroke-color:var(--pink)}
+.links{display:flex;flex-wrap:wrap;gap:10px;margin-top:28px}
+.pill{display:inline-block;text-decoration:none;border:1px solid var(--line);border-radius:999px;padding:12px 16px}
+.pill:hover{border-color:var(--pink);color:var(--pink)}
+
+footer{border-top:1px solid var(--line);padding-block:30px calc(30px + env(safe-area-inset-bottom,0px))}
+footer .wrap{display:flex;justify-content:space-between;align-items:center;gap:20px;flex-wrap:wrap;color:var(--mute)}
+footer img{width:48px}
+
+/* reveal */
+.rv{opacity:0;transform:translateY(26px);transition:opacity .9s ease,transform 1s cubic-bezier(.2,.8,.2,1)}
+.rv.in{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){.rv{opacity:1;transform:none}}
+
+/* lightbox */
+dialog{border:0;padding:0;background:transparent;max-width:96vw;max-height:96vh}
+dialog::backdrop{background:rgba(5,5,6,.94);backdrop-filter:blur(6px)}
+dialog img{max-width:96vw;max-height:90vh;width:auto;height:auto}
+#lbx{all:unset;cursor:pointer;display:block;margin:0 0 10px auto;color:var(--paper);padding:8px 12px;border:1px solid var(--line);border-radius:999px;background:var(--panel)}
+</style>
+</head>
+<body>
+<div class="grain" aria-hidden="true"></div>
+<nav class="nav" aria-label="Main">
+  <a class="logo" href="#top" aria-label="Back to top"><img src="assets/logo_sd.webp" alt=""></a>
+  <a href="#work">work</a>
+  <a class="hide-s" href="#about">about</a>
+  <a class="hide-s" href="/">full portfolio</a>
+  <a href="#contact" class="cta">contact</a>
+</nav>
+
+<main id="top">
+<header class="cover">
+  <div class="txt">
+    <p class="kick mono"><span class="dot"></span>Portfolio 2026</p>
+    <h1 class="name"><span>Katharina</span><span class="l2">Campos</span></h1>
+    <p class="roles mono">Styling<i>·</i>Photography<i>·</i>Art direction</p>
+    <p class="state">I’m a Brazilian designer and photographer based in Oakland. I style and shoot people from where they come from. Street culture, ritual, sun, skin and lettering keep showing up in my work, so this portfolio follows them.</p>
+    <nav class="toc mono" aria-label="Chapters">
+      <a href="#walk"><b>I</b>Walk of Fame</a><a href="#bruja"><b>II</b>Bruja</a><a href="#letters"><b>—</b>Letters</a><a href="#national"><b>III</b>National</a><a href="#sol"><b>IV</b>Corpo e Sol</a>
+    </nav>
+  </div>
+  <figure class="f"><img src="assets/lci/m_m06.webp" alt="Close-up in a pool: braids, gold eye makeup, eyes closed, hand to the face"></figure>
+</header>
+
+<div id="work"></div>
+
+<!-- I. WALK OF FAME -->
+<section class="wrap ch" id="walk" aria-label="I. Walk of Fame">
+  <div class="opener rv">
+    <figure class="f lead"><button type="button" class="zoom" aria-label="Enlarge image"><img src="assets/lci/m_m08.webp" alt="Two women lying on the Hollywood Walk of Fame next to a skateboard, shot from above" loading="lazy"></button></figure>
+    <div class="side">
+      <span class="num">I.</span>
+      <h2 class="ttl">Walk of<br>Fame</h2>
+      <p class="desc">Hollywood Boulevard and a hotel pool, shot on film. Denim, chrome, braids, a skateboard on the stars.</p>
+      <span class="role mono">Styling · Art direction</span>
+      <figure class="f small"><button type="button" class="zoom" aria-label="Enlarge image"><img src="assets/lci/m_m01.webp" alt="Lying on a pool float, braids and gold jewelry" loading="lazy"></button></figure>
+    </div>
+  </div>
+</section>
+
+<!-- II. BRUJA -->
+<section class="wrap ch" id="bruja" aria-label="II. Bruja">
+  <div class="opener flip rv">
+    <figure class="f lead"><button type="button" class="zoom" aria-label="Enlarge image"><img src="assets/lci/c_cecce89.webp" alt="Cece under a white lace veil holding tarot cards, band tee and fishnets, in a garden" loading="lazy" style="object-position:50% 35%"></button></figure>
+    <div class="side">
+      <span class="num">II.</span>
+      <h2 class="ttl">Bruja</h2>
+      <p class="desc">Cece Sells Spells, a spiritual services brand. Lace veil, band tee, fishnets, red nails, sage and tarot: the brand’s rituals worn as a look.</p>
+      <span class="role mono">Styling · Photography · Art direction</span>
+      <figure class="f small"><button type="button" class="zoom" aria-label="Enlarge image"><img src="assets/lci/c_cece79.webp" alt="A Santa Muerte prayer candle among the trees" loading="lazy"></button></figure>
+    </div>
+  </div>
+  <div class="row r3 rv" style="margin-top:clamp(60px,8vw,120px)">
+    <figure class="f"><button type="button" class="zoom" aria-label="Enlarge image"><img src="assets/lci/c_cec22_sage.webp" alt="Hands with red nails lighting a sage bundle" loading="lazy"></button></figure>
+    <figure class="f"><button type="button" class="zoom" aria-label="Enlarge image"><img src="assets/lci/c_cece_tarotreading.webp" alt="Hands holding a tarot deck" loading="lazy"></button></figure>
+    <figure class="f"><button type="button" class="zoom" aria-label="Enlarge image"><img src="assets/lci/c_cece60.webp" alt="Hand holding a glowing pink oil dropper bottle" loading="lazy"></button></figure>
+  </div>
+  <p class="cap mono">The hands: sage, tarot, oil</p>
+  <div class="row r3 rv" style="margin-top:clamp(50px,6vw,90px)">
+    <figure class="f"><button type="button" class="zoom" aria-label="Enlarge image"><img src="assets/lci/c_cece75.webp" alt="Cece on the phone in sunglasses, laughing, tattoos and bracelets" loading="lazy"></button></figure>
+    <figure class="f"><button type="button" class="zoom" aria-label="Enlarge image"><img src="assets/lci/c_cec24.webp" alt="Cece smiling in golden light, hoop earrings and green jacket" loading="lazy" style="object-position:50% 30%"></button></figure>
+    <figure class="f"><button type="button" class="zoom" aria-label="Enlarge image"><img src="assets/lci/c_ceceportrait4.webp" alt="Cece at a railing under a purple sunset sky" loading="lazy"></button></figure>
+  </div>
+  <p class="cap mono">Ritual as styling: every prop is part of the outfit.</p>
+</section>
+
+<!-- LETTERS -->
+<section class="bleed" id="letters" aria-label="Interlude: Letters">
+  <figure class="f rv" style="background:#000"><button type="button" class="zoom" aria-label="Enlarge image"><img src="assets/lci/h_wide.webp" alt="Hood Ritual blackletter wordmark in violet on black" loading="lazy"></button></figure>
+  <div class="wrap"><span class="mono" style="color:var(--pink)">Interlude — Letters</span><span class="mono" style="color:var(--mute)">Lettering · Type design</span></div>
+</section>
+<section class="wrap" aria-label="Letters on garments">
+  <div class="row r3 rv" style="margin-top:clamp(40px,5vw,70px)">
+    <figure class="f"><button type="button" class="zoom" aria-label="Enlarge image"><img src="assets/lci/h_hoodie.webp" alt="Hood Ritual hoodie, front and back" loading="lazy"></button></figure>
+    <figure class="f"><button type="button" class="zoom" aria-label="Enlarge image"><img src="assets/lci/h_decks.webp" alt="Three Hood Ritual skate decks" loading="lazy"></button></figure>
+    <figure class="f"><button type="button" class="zoom" aria-label="Enlarge image"><img src="assets/lci/h_brux.webp" alt="Bruxaria typeface in white on red" loading="lazy"></button></figure>
+  </div>
+  <p class="cap mono">Lettering is where my styling starts: the same marks go on hoodies, decks and sets. Hood Ritual · Bruxaria typeface</p>
+</section>
+
+<!-- III. NATIONAL -->
+<section class="wrap ch" id="national" aria-label="III. National">
+  <div class="opener rv">
+    <figure class="f lead"><button type="button" class="zoom" aria-label="Enlarge image"><img src="assets/lci/m_m10.webp" alt="Red hair, black cap and jersey, gold nails, under a freeway overpass" loading="lazy"></button></figure>
+    <div class="side">
+      <span class="num">III.</span>
+      <h2 class="ttl">National</h2>
+      <p class="desc">San Francisco Bay. Oversized jersey, red hair and gold nails under the freeway, then the same look under red light.</p>
+      <span class="role mono">Styling · Art direction</span>
+    </div>
+  </div>
+  <div class="solo rv"><figure class="f"><button type="button" class="zoom" aria-label="Enlarge image"><img src="assets/lci/m_m14.webp" alt="Lying in dry grass in the jersey, red hair spread out" loading="lazy"></button></figure></div>
+  <div class="solo tall rv"><figure class="f"><button type="button" class="zoom" aria-label="Enlarge image"><img src="assets/lci/m_m18.webp" alt="The same look reflected in a dressing-room mirror under red light" loading="lazy"></button></figure><p class="cap mono">After dark, the same look, under red light.</p></div>
+</section>
+
+<!-- IV. CORPO E SOL -->
+<section class="wrap ch" id="sol" aria-label="IV. Corpo e Sol">
+  <div class="pair-note rv" style="align-items:end;margin-bottom:clamp(28px,4vw,50px)">
+    <div><span class="num">IV.</span><h2 class="ttl" style="margin-top:18px">Corpo e Sol</h2></div>
+    <div style="display:flex;flex-direction:column;gap:16px;align-items:flex-start"><p class="desc">Brazil. Bleached hair, gold chains, tulle, printed florals and late-afternoon light on skin.</p><span class="role mono">Photography · Styling</span></div>
+  </div>
+  <div class="row r3 rv">
+    <figure class="f"><button type="button" class="zoom" aria-label="Enlarge image"><img src="assets/n_5494eb8b.webp" alt="Bleached hair and gold chains in late-afternoon light" loading="lazy" style="object-position:50% 40%"></button></figure>
+    <figure class="f"><button type="button" class="zoom" aria-label="Enlarge image"><img src="assets/n_20561564.webp" alt="Portrait among leaves, gold necklace, warm light on skin" loading="lazy" style="object-position:50% 40%"></button></figure>
+    <figure class="f"><button type="button" class="zoom" aria-label="Enlarge image"><img src="assets/photo_10.webp" alt="Portrait framed by pink tulle" loading="lazy"></button></figure>
+  </div>
+  <div class="row r2c rv">
+    <figure class="f"><button type="button" class="zoom" aria-label="Enlarge image"><img src="assets/lci/s_a02.webp" alt="Printed floral dress in front of a yellow church" loading="lazy" style="object-position:50% 45%"></button></figure>
+    <figure class="f"><button type="button" class="zoom" aria-label="Enlarge image"><img src="assets/lci/m_d25.webp" alt="Red braids, leaning on the edge of a pool at golden hour" loading="lazy"></button></figure>
+  </div>
+</section>
+
+<!-- CLOSING IMAGE -->
+<section class="wrap close" aria-label="Closing image">
+  <figure class="f rv"><button type="button" class="zoom" aria-label="Enlarge image"><img src="assets/lci/c_cece87.webp" alt="Cece veiled at night" loading="lazy"></button></figure>
+  <p class="cap mono" style="width:min(100%,760px)">II — Bruja, after dark</p>
+</section>
+
+<!-- DESIGN PRACTICE -->
+<section class="wrap ch" aria-label="Design practice">
+  <div class="sec-h"><h2>Design practice</h2><span class="bar"></span><span class="mono">behind the images</span></div>
+  <p class="lede-s">My background is in graphic design and typography. It’s how I build the worlds I shoot: the brand, the letters, the objects.</p>
+  <div class="cards">
+    <a class="card" href="/cece-sells-spells"><span class="im"><img src="assets/case/cece/cece-cover-scroll.jpg" alt="Cece Sells Spells website" loading="lazy" style="object-position:50% 0"></span><span class="lb"><span><b>Cece Sells Spells</b><span class="mono">Brand &amp; website</span></span><span class="ar">→</span></span></a>
+    <a class="card" href="/maracatu"><span class="im"><img src="assets/case/maracatu/mc_cover.webp" alt="Maracatu Rhythm booklet" loading="lazy" style="object-position:50% 8%"></span><span class="lb"><span><b>Maracatu Rhythm</b><span class="mono">Object story · booklet + AR</span></span><span class="ar">→</span></span></a>
+    <a class="card" href="/hood-ritual"><span class="im"><img src="assets/hood_cover.webp" alt="Hood Ritual lettering" loading="lazy"></span><span class="lb"><span><b>Hood Ritual</b><span class="mono">Lettering</span></span><span class="ar">→</span></span></a>
+    <a class="card" href="/technogothic"><span class="im"><img src="assets/proj_techno.webp" alt="Technogothic typeface record sleeve" loading="lazy"></span><span class="lb"><span><b>Technogothic</b><span class="mono">Typeface</span></span><span class="ar">→</span></span></a>
+  </div>
+</section>
+
+<!-- ABOUT -->
+<section class="wrap ch" id="about" aria-label="About">
+  <div class="about">
+    <figure class="f rv"><img src="assets/about_bw.webp" alt="Katharina Campos" loading="lazy" style="object-position:50% 30%"></figure>
+    <div class="rv">
+      <span class="num">About</span>
+      <h2 style="margin-top:18px">Katharina<br>Campos</h2>
+      <p>I grew up in Brazil and moved to the US on my own to study design. I style, shoot and art-direct people and brands, and I build the visual world around them: lettering, color, objects and the final image.</p>
+      <p>Most of what I make starts with culture: Brazilian street life, music, ritual and the people around me.</p>
+      <dl class="facts">
+        <div><dt>Photography</dt><dd>New York Film Academy</dd></div>
+        <div><dt>Design</dt><dd>BA, Visual Communication Design · San Francisco State University</dd></div>
+        <div><dt>Now</dt><dd>MA in Design (in progress) · San Francisco State University</dd></div>
+        <div><dt>Studio</dt><dd>Style Dial Studio · styling, photography, brand identity</dd></div>
+        <div><dt>Languages</dt><dd>Portuguese, English, Spanish</dd></div>
+      </dl>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section class="wrap contact" id="contact" aria-label="Contact">
+  <span class="num">Contact</span>
+  <h2 style="margin-top:18px"><a href="mailto:katharinacamposs@gmail.com">Let’s<br>talk</a></h2>
+  <div class="links mono">
+    <a class="pill" href="mailto:katharinacamposs@gmail.com">katharinacamposs@gmail.com</a>
+    <a class="pill" href="https://www.instagram.com/styledial.studio/" target="_blank" rel="noopener">@styledial.studio</a>
+    <a class="pill" href="/">Full portfolio →</a>
+  </div>
+</section>
+</main>
+
+<footer><div class="wrap mono">
+  <a href="/"><img src="assets/logo_sd.webp" alt="Style Dial home"></a>
+  <span>Katharina Campos · Oakland, California</span>
+  <a class="pill" href="#top" style="text-decoration:none">Back to top ↑</a>
+</div></footer>
+
+<dialog id="lb" aria-label="Image viewer"><button type="button" id="lbx" class="mono">close ✕</button><img id="lbi" alt=""></dialog>
+<script>
+const lb=document.getElementById('lb'),lbi=document.getElementById('lbi');
+document.querySelectorAll('.zoom').forEach(b=>b.onclick=()=>{const i=b.querySelector('img');lbi.src=i.currentSrc||i.src;lbi.alt=i.alt;lb.showModal()});
+document.getElementById('lbx').onclick=()=>lb.close();lb.addEventListener('click',e=>{if(e.target===lb)lb.close()});
+function fit(){document.querySelectorAll('.name span').forEach(el=>{el.style.fontSize='';let f=parseFloat(getComputedStyle(el).fontSize);const avail=el.parentElement.clientWidth;let n=0;while(el.scrollWidth>avail&&n++<40){f*=.95;el.style.fontSize=f+'px'}})}
+(document.fonts?document.fonts.ready:Promise.resolve()).then(fit);addEventListener('resize',fit);
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{rootMargin:'0px 0px -6% 0px'});
+document.querySelectorAll('.rv').forEach(el=>io.observe(el));
+</script>
+</body></html>
