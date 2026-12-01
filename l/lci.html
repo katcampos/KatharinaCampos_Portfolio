@@ -1,6 +1,6 @@
 <!doctype html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Katharina Campos · Fashion, Styling & Photography · Portfolio</title>
+<title>Katharina Campos · Fashion Styling, Art Direction & Photography</title>
 <meta name="description" content="Katharina Campos — Brazilian stylist, photographer and art director. Fashion and portrait work from Los Angeles, the Bay Area and Brazil.">
 <meta name="robots" content="noindex">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -147,6 +147,19 @@ footer img{width:48px}
 .rv.in{opacity:1;transform:none}
 @media (prefers-reduced-motion:reduce){.rv{opacity:1;transform:none}}
 
+
+/* capabilities */
+.caps{margin-top:clamp(70px,9vw,130px)}
+.capl{list-style:none;margin:0;padding:0;border-top:1px solid var(--line)}
+.capl li{display:grid;grid-template-columns:48px minmax(0,1fr) minmax(0,1.4fr);gap:clamp(12px,3vw,40px);align-items:baseline;padding:18px 0;border-bottom:1px solid var(--line)}
+.capl .cn{font:500 12px/1 var(--mono);color:var(--mute)}
+.capl b{font:800 clamp(20px,2.2vw,30px)/1.05 var(--display);font-stretch:125%;font-variation-settings:"wdth" 125;text-transform:uppercase}
+.capl span:last-child{color:var(--mute);font-size:15px;line-height:1.5}
+.capl li.lead1 b{font-size:clamp(28px,3.8vw,56px);color:var(--paper)}
+.capl li.lead1 .cn{color:var(--pink)}
+.capl li.sup b{font-size:clamp(16px,1.6vw,20px);color:var(--mute)}
+@media (max-width:700px){.capl li{grid-template-columns:34px 1fr}.capl span:last-child{grid-column:2}}
+
 /* lightbox */
 dialog{border:0;padding:0;background:transparent;max-width:96vw;max-height:96vh}
 dialog::backdrop{background:rgba(5,5,6,.94);backdrop-filter:blur(6px)}
@@ -169,14 +182,26 @@ dialog img{max-width:96vw;max-height:90vh;width:auto;height:auto}
   <div class="txt">
     <p class="kick mono"><span class="dot"></span>Portfolio 2026</p>
     <h1 class="name"><span>Katharina</span><span class="l2">Campos</span></h1>
-    <p class="roles mono">Styling<i>·</i>Photography<i>·</i>Art direction</p>
-    <p class="state">I’m a Brazilian designer and photographer based in Oakland. I style and shoot people from where they come from. Street culture, ritual, sun, skin and lettering keep showing up in my work, so this portfolio follows them.</p>
+    <p class="roles mono">Fashion styling<i>·</i>Art direction<i>·</i>Photography</p>
+    <p class="state">I’m a Brazilian stylist and photographer based in Oakland, with a background in design. I style and shoot people from where they come from. Street culture, ritual, sun, skin and lettering keep showing up in my work, so this portfolio follows them.</p>
     <nav class="toc mono" aria-label="Chapters">
       <a href="#walk"><b>I</b>Walk of Fame</a><a href="#bruja"><b>II</b>Bruja</a><a href="#letters"><b>—</b>Letters</a><a href="#national"><b>III</b>National</a><a href="#sol"><b>IV</b>Corpo e Sol</a>
     </nav>
   </div>
   <figure class="f"><img src="assets/lci/m_m06.webp" alt="Close-up in a pool: braids, gold eye makeup, eyes closed, hand to the face"></figure>
 </header>
+
+
+<section class="wrap caps" aria-label="What I do">
+  <div class="sec-h"><h2>What I do</h2><span class="bar"></span></div>
+  <ol class="capl">
+    <li class="lead1"><span class="cn">01</span><b>Fashion styling</b><span>Building looks from culture: outfits, accessories, props and the details that make a person read as themselves.</span></li>
+    <li class="lead1"><span class="cn">02</span><b>Art direction</b><span>Concept, location, palette and mood for each shoot, from the first reference to the final edit.</span></li>
+    <li><span class="cn">03</span><b>Apparel graphics</b><span>Lettering and prints made for clothes: hoodies, skate decks, tees.</span></li>
+    <li><span class="cn">04</span><b>Photography</b><span>Film and digital portraits. Trained at New York Film Academy.</span></li>
+    <li class="sup"><span class="cn">05</span><b>Graphic design &amp; type</b><span>Brand identity, typefaces and web: the tools behind the images.</span></li>
+  </ol>
+</section>
 
 <div id="work"></div>
 
@@ -223,7 +248,7 @@ dialog img{max-width:96vw;max-height:90vh;width:auto;height:auto}
 <!-- LETTERS -->
 <section class="bleed" id="letters" aria-label="Interlude: Letters">
   <figure class="f rv" style="background:#000"><button type="button" class="zoom" aria-label="Enlarge image"><img src="assets/lci/h_wide.webp" alt="Hood Ritual blackletter wordmark in violet on black" loading="lazy"></button></figure>
-  <div class="wrap"><span class="mono" style="color:var(--pink)">Interlude — Letters</span><span class="mono" style="color:var(--mute)">Lettering · Type design</span></div>
+  <div class="wrap"><span class="mono" style="color:var(--pink)">Interlude — Letters on clothes</span><span class="mono" style="color:var(--mute)">Apparel graphics · Lettering</span></div>
 </section>
 <section class="wrap" aria-label="Letters on garments">
   <div class="row r3 rv" style="margin-top:clamp(40px,5vw,70px)">
@@ -231,7 +256,7 @@ dialog img{max-width:96vw;max-height:90vh;width:auto;height:auto}
     <figure class="f"><button type="button" class="zoom" aria-label="Enlarge image"><img src="assets/lci/h_decks.webp" alt="Three Hood Ritual skate decks" loading="lazy"></button></figure>
     <figure class="f"><button type="button" class="zoom" aria-label="Enlarge image"><img src="assets/lci/h_brux.webp" alt="Bruxaria typeface in white on red" loading="lazy"></button></figure>
   </div>
-  <p class="cap mono">Lettering is where my styling starts: the same marks go on hoodies, decks and sets. Hood Ritual · Bruxaria typeface</p>
+  <p class="cap mono">Hood Ritual merch: my blackletter on hoodies and decks. Bruxaria, my typeface.</p>
 </section>
 
 <!-- III. NATIONAL -->
@@ -253,7 +278,7 @@ dialog img{max-width:96vw;max-height:90vh;width:auto;height:auto}
 <section class="wrap ch" id="sol" aria-label="IV. Corpo e Sol">
   <div class="pair-note rv" style="align-items:end;margin-bottom:clamp(28px,4vw,50px)">
     <div><span class="num">IV.</span><h2 class="ttl" style="margin-top:18px">Corpo e Sol</h2></div>
-    <div style="display:flex;flex-direction:column;gap:16px;align-items:flex-start"><p class="desc">Brazil. Bleached hair, gold chains, tulle, printed florals and late-afternoon light on skin.</p><span class="role mono">Photography · Styling</span></div>
+    <div style="display:flex;flex-direction:column;gap:16px;align-items:flex-start"><p class="desc">Brazil. Bleached hair, gold chains, tulle, printed florals and late-afternoon light on skin.</p><span class="role mono">Styling · Photography</span></div>
   </div>
   <div class="row r3 rv">
     <figure class="f"><button type="button" class="zoom" aria-label="Enlarge image"><img src="assets/n_5494eb8b.webp" alt="Bleached hair and gold chains in late-afternoon light" loading="lazy" style="object-position:50% 40%"></button></figure>
@@ -297,7 +322,7 @@ dialog img{max-width:96vw;max-height:90vh;width:auto;height:auto}
         <div><dt>Photography</dt><dd>New York Film Academy</dd></div>
         <div><dt>Design</dt><dd>BA, Visual Communication Design · San Francisco State University</dd></div>
         <div><dt>Now</dt><dd>MA in Design (in progress) · San Francisco State University</dd></div>
-        <div><dt>Studio</dt><dd>Style Dial Studio · styling, photography, brand identity</dd></div>
+        <div><dt>Studio</dt><dd>Style Dial Studio · styling, art direction, photography, brand identity</dd></div>
         <div><dt>Languages</dt><dd>Portuguese, English, Spanish</dd></div>
       </dl>
     </div>
